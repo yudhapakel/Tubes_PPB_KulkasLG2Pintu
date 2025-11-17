@@ -1,0 +1,35 @@
+
+# Flutter & Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+*.log
+
+# Android
+android/.gradle/
+**/build/
+**/captures/
+local.properties
+*.keystore
+*.jks
+app/*.apk
+app/*.aab
+
+# iOS & macOS
+ios/Pods/
+macos/Pods/
+**/DerivedData/
+**/*.xcworkspace/
+**/*.xcuserdatad/
+**/*.xcuserstate
+
+# Windows, Linux
+windows/**/x64/
+linux/**/cmake-build-*/
+**/.generated/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
